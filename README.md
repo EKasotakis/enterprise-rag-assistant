@@ -88,8 +88,8 @@ ollama pull qwen3:4b
 Clone the repository:
 
 ```bash
-git clone <REPOSITORY_URL>
-cd Enterprise_RAG_Assistant
+git clone https://github.com/EKasotakis/enterprise-rag-assistant.git
+cd enterprise-rag-assistant
 ```
 
 Create a local environment file:
