@@ -1,0 +1,89 @@
+
+{
+  "dataset_name": "Synthetic Enterprise Knowledge Evaluation",
+  "version": "1.0",
+  "documents": [
+    {
+      "id": "finance",
+      "filename": "finance_policy.txt",
+      "content": "Acme Corporation reported revenue of 15 million euros in 2025. Operating expenses were 11 million euros. The company headquarters are in Luxembourg."
+    },
+    {
+      "id": "hr",
+      "filename": "hr_policy.txt",
+      "content": "Acme Corporation employs 120 people. Full-time employees receive 25 days of annual leave per year. Employees must request leave through the HR portal."
+    },
+    {
+      "id": "it",
+      "filename": "it_security.txt",
+      "content": "All employees must use multi-factor authentication. Passwords must contain at least 12 characters. Security incidents must be reported to the IT security team."
+    },
+    {
+      "id": "operations",
+      "filename": "operations.txt",
+      "content": "Acme Corporation operates three European offices. Its Luxembourg headquarters coordinate financial reporting and operational planning. The IT department maintains network infrastructure."
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "question": "What was Acme Corporation's revenue in 2025?",
+      "expected_answer": "15 million euros",
+      "expected_sources": ["finance"],
+      "type": "direct"
+    },
+    {
+      "id": "q2",
+      "question": "How many days of annual leave do employees receive?",
+      "expected_answer": "25 days",
+      "expected_sources": ["hr"],
+      "type": "direct"
+    },
+    {
+      "id": "q3",
+      "question": "What is the minimum password length?",
+      "expected_answer": "12 characters",
+      "expected_sources": ["it"],
+      "type": "direct"
+    },
+    
+    {
+    "id": "q4",
+    "question": "What was Acme Corporation's revenue in 2025, and how many days of annual leave do employees receive?",
+    "expected_answer": "15 million euros in revenue and 25 days of annual leave",
+    "expected_sources": ["finance", "hr"],
+    "type": "multi_passage"
+    }
+    ,
+    {
+      "id": "q5",
+      "question": "Who is the CEO of Acme Corporation?",
+      "expected_answer": null,
+      "expected_sources": [],
+      "type": "unanswerable"
+    },
+    
+    {
+    "id": "q6",
+    "question": "What is the difference between Acme Corporation's revenue and operating expenses in 2025?",
+    "expected_answer": "4 million euros",
+    "expected_sources": ["finance"],
+    "type": "reasoning"
+    }
+    ,
+    {
+      "id": "q7",
+      "question": "What is the company's remote working policy?",
+      "expected_answer": null,
+      "expected_sources": [],
+      "type": "unanswerable"
+    },
+    {
+      "id": "q8",
+      "question": "Which team handles security incidents?",
+      "expected_answer": "IT security team",
+      "expected_sources": ["it"],
+      "type": "direct"
+    }
+  ]
+}

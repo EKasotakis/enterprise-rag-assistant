@@ -1,0 +1,31 @@
+
+# Python virtual environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+test_temp/
+
+# Git
+.git/
+.gitignore
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Local documents and vector indexes
+data/
+
+# Tests and evaluation
+tests/
+docs/
+
+# Development files
+.vscode/
+.idea/
+*.log
+
+# Docker Compose configuration
+docker-compose.yml
